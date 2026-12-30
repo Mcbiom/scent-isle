@@ -18,7 +18,7 @@
 /* ===== YOUR CONTACT DETAILS: fill in any you want, leave the rest as "" ===== */
 const CONTACT = {
   facebook: "",   // full link, e.g. "https://www.facebook.com/yourpage"
-  email:    "",   // e.g. "hello@yourdomain.com"
+  email:    "scentisleiom@gmail.com",   // e.g. "hello@yourdomain.com"
   whatsapp: ""    // number with 44 and no spaces or plus, e.g. "447624000000"
 };
 /* =========================================================================== */
@@ -74,6 +74,7 @@ h2{font-size:clamp(1.9rem,4vw,2.8rem)}
 .contact .btn{background:var(--saffron);color:var(--plum)}
 .contact .btn:hover{background:var(--paper)}
 .contact .btns:empty{display:none}
+.contact .addr{margin-top:14px;font-weight:600;user-select:all}
 .contact .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 footer{padding:28px 0 40px;color:var(--soft);font-size:.95rem;border-top:1px solid #2b163826}
 footer p{max-width:72ch}
@@ -165,6 +166,7 @@ document.getElementById("contactText").textContent = b.length
  : "Contact details are going up here shortly. Check back soon to get your name down.";
 const box = document.getElementById("contactBtns");
 b.forEach(([href,label]) => { const a=document.createElement("a"); a.className="btn"; a.href=href; a.textContent=label; box.appendChild(a); });
+if (CONTACT.email) { const p=document.createElement("p"); p.className="addr"; p.textContent=CONTACT.email; box.after(p); }
 </script>
 </body>
 </html>
