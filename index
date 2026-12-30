@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scent Isle | Arabian perfumes on the Isle of Man</title>
+<meta name="description" content="Arabian perfumes and colognes, here on the Isle of Man. Lattafa, Armaf and Afnan. Launching soon.">
+<meta name="theme-color" content="#F2B04A">
+<meta property="og:title" content="Scent Isle">
+<meta property="og:description" content="Arabian perfumes, here on the Island. Launching soon.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F2B04A'/%3E%3Crect x='12' y='4' width='8' height='6' rx='1' fill='%232B1638'/%3E%3Crect x='6' y='11' width='20' height='17' rx='4' fill='%230E6A70'/%3E%3Cpath d='M6 21l6-5 5 4 4-3 5 4v3a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z' fill='%232B1638'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+
+<script>
+/* ===== YOUR CONTACT DETAILS: fill in any you want, leave the rest as "" ===== */
+const CONTACT = {
+  facebook: "",   // full link, e.g. "https://www.facebook.com/yourpage"
+  email:    "",   // e.g. "hello@yourdomain.com"
+  whatsapp: ""    // number with 44 and no spaces or plus, e.g. "447624000000"
+};
+/* =========================================================================== */
+</script>
+
+<style>
+:root{--saffron:#F2B04A;--plum:#2B1638;--sea:#0E6A70;--paper:#FFF7E8;--soft:#5E4A69;
+--display:"Young Serif",Georgia,serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--plum);font:400 1.0625rem/1.6 var(--body)}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+
+.hero{background:var(--saffron);overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0}
+.logo{font:400 1.5rem/1 var(--display);text-decoration:none}
+.soon{font-weight:700;font-size:.95rem}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:28px 0 72px}
+h1{font-size:clamp(2.7rem,7vw,5rem)}
+.lead{font-size:1.2rem;max-width:34ch;margin:22px 0 30px}
+.btn{display:inline-block;background:var(--plum);color:var(--paper);font-weight:700;text-decoration:none;padding:14px 24px;border-radius:10px}
+.btn:hover{background:var(--sea)}
+.bottle{width:min(360px,100%);justify-self:center;display:block;height:auto}
+.wave{animation:drift 7s ease-in-out infinite alternate}
+.wave.b{animation-duration:10s;animation-direction:alternate-reverse}
+@keyframes drift{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+@media (prefers-reduced-motion:reduce){.wave{animation:none}html{scroll-behavior:auto}}
+
+section{padding:72px 0}
+h2{font-size:clamp(1.9rem,4vw,2.8rem)}
+.intro{color:var(--soft);max-width:56ch;margin-top:14px}
+.range{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.range li{display:grid;grid-template-columns:52px 1fr;gap:18px;align-items:center;padding:20px 0;border-top:1px solid #2b163826}
+.range svg{width:52px;height:66px;display:block}
+.range h3{font-size:1.35rem}
+.house{font-weight:600;font-size:.95rem;color:var(--sea)}
+.notes{color:var(--soft);font-size:1rem}
+
+.why{background:var(--sea);color:var(--paper)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:34px}
+.why h3{font-size:1.3rem;margin-bottom:8px}
+
+.contact .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+footer{padding:28px 0 40px;color:var(--soft);font-size:.95rem;border-top:1px solid #2b163826}
+footer p{max-width:72ch}
+
+@media (max-width:760px){
+ .hero-grid{grid-template-columns:1fr;gap:32px;padding:12px 0 48px}
+ .bottle{width:min(250px,72%)}
+ .range,.why-grid{grid-template-columns:1fr}
+ .why-grid{gap:26px}
+ section{padding:54px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="top"><a class="logo" href="#">Scent Isle</a><span class="soon">Launching soon</span></div>
+  <div class="hero-grid">
+   <div>
+    <h1>Arabian perfumes, here on the Island.</h1>
+    <p class="lead">Lattafa, Armaf and Afnan, from a small Isle of Man seller. Order locally, then collect or have it posted.</p>
+    <a class="btn" href="#range">See the first scents</a>
+   </div>
+   <svg class="bottle" viewBox="0 0 360 440" role="img" aria-label="A perfume bottle with an island and the sea inside it">
+    <defs><clipPath id="glass"><rect x="42" y="142" width="276" height="270" rx="38"/></clipPath></defs>
+    <rect x="128" y="18" width="104" height="82" rx="10" fill="#2B1638"/>
+    <rect x="148" y="100" width="64" height="32" fill="#0E6A70"/>
+    <rect x="30" y="130" width="300" height="294" rx="48" fill="#FFF7E8"/>
+    <g clip-path="url(#glass)">
+     <rect x="42" y="142" width="276" height="270" fill="#F7CF8A"/>
+     <circle cx="228" cy="232" r="42" fill="#E4572E"/>
+     <path d="M30 330 L82 282 L112 300 L160 236 L202 284 L232 266 L282 312 L330 330 V400 H30 Z" fill="#2B1638"/>
+     <path class="wave b" d="M0 326 q30 -16 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V430 H0Z" fill="#3C9A97"/>
+     <path class="wave" d="M-10 352 q32 -16 64 0 t64 0 t64 0 t64 0 t64 0 t64 0 V430 H-10Z" fill="#0E6A70"/>
+    </g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="range">
+ <div class="wrap">
+  <h2>The first scents we're lining up</h2>
+  <p class="intro">We're starting small with the ones people ask for by name. Prices will go up here when we open for pre-orders.</p>
+  <ul class="range" id="list"></ul>
+ </div>
+</section>
+
+<section class="why">
+ <div class="wrap">
+  <h2>How it will work</h2>
+  <div class="why-grid">
+   <div><h3>Pre-order first</h3><p>Tell us what you'd like and we'll bring it in, so nobody is paying for shelves of stock.</p></div>
+   <div><h3>Sealed bottles</h3><p>Everything in its original retail box, bought through UK trade suppliers.</p></div>
+   <div><h3>Collect or post</h3><p>We're planning collection on the Island as well as tracked local post.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <h2>Want one from the first order?</h2>
+  <p class="intro" id="contactText"></p>
+  <div class="btns" id="contactBtns"></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>Scent Isle, Isle of Man. We are an independent seller. Lattafa, Armaf, Afnan and their perfume names are trade marks of their owners.</p></div></footer>
+
+<script>
+const RANGE = [
+ ["Yara","Lattafa","Orchid, tangerine and soft vanilla","#EFA3B5"],
+ ["Khamrah","Lattafa","Cinnamon, dates, praline and vanilla","#9A4B21"],
+ ["Eclaire","Lattafa","Caramel, milk, honey and vanilla","#E8C48F"],
+ ["Club de Nuit Intense Man","Armaf","Pineapple, bergamot and smoky birch","#3B3B46"],
+ ["Asad","Lattafa","Black pepper, tobacco, coffee and vanilla","#1E1A1C"],
+ ["9PM","Afnan","Apple, cinnamon, lavender and vanilla","#3A2A7A"],
+ ["Yara mini set","Lattafa","Four 5ml minis, for trying or gifting","#D9799A"],
+ ["9PM Rebel","Afnan","Pineapple, mandarin, caramel and oakmoss","#B3262E"]
+];
+document.getElementById("list").innerHTML = RANGE.map(([n,h,d,c]) =>
+ `<li><svg viewBox="0 0 52 66" aria-hidden="true"><rect x="18" y="2" width="16" height="13" rx="2" fill="#2B1638"/><rect x="21" y="15" width="10" height="5" fill="#0E6A70"/><rect x="4" y="20" width="44" height="44" rx="8" fill="${c}"/><rect x="10" y="26" width="5" height="30" rx="2.5" fill="#fff" opacity=".35"/></svg>
+ <div><h3>${n}</h3><p class="house">${h}</p><p class="notes">${d}</p></div></li>`).join("");
+
+const b = [];
+if (CONTACT.facebook) b.push([CONTACT.facebook,"Message us on Facebook"]);
+if (CONTACT.whatsapp) b.push(["https://wa.me/"+CONTACT.whatsapp+"?text="+encodeURIComponent("Hi Scent Isle, I'm interested in: "),"WhatsApp us"]);
+if (CONTACT.email) b.push(["mailto:"+CONTACT.email+"?subject="+encodeURIComponent("Scent Isle first order"),"Email us"]);
+document.getElementById("contactText").textContent = b.length
+ ? "Tell us which scents you like and we'll let you know as soon as pre-orders open. There's nothing to pay now."
+ : "Contact details are going up here shortly. Check back soon to get your name down.";
+const box = document.getElementById("contactBtns");
+b.forEach(([href,label]) => { const a=document.createElement("a"); a.className="btn"; a.href=href; a.textContent=label; box.appendChild(a); });
+</script>
+</body>
+</html>
